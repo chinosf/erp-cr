@@ -1,0 +1,28 @@
+# Enable Rewrite Engine
+RewriteEngine On
+
+# Enable CORS
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+</IfModule>
+
+# Block access to hidden files
+<FilesMatch "^\.">
+    #Order allow,deny
+    #Deny from all
+</FilesMatch>
+
+# Block access to specific files
+<FilesMatch "\.(env|log|ini|php|sql)$">
+    #Order allow,deny
+    #Deny from all
+</FilesMatch>
+
+# Serve static files directly
+RewriteCond %{REQUEST_URI} \.(css|js|png|jpg|jpeg|gif|ico|svg|woff|woff2|ttf|eot|map)$ [NC]
+RewriteRule ^ - [L]
+
+# Route all requests to index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L,QSA]

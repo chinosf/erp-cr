@@ -1,0 +1,19 @@
+[Thu Feb 19 14:47:47 2026] PHP 7.4.33 Development Server (http://localhost:8000) started
+[Thu Feb 19 14:50:23 2026] [::1]:56265 Accepted
+[Thu Feb 19 14:50:23 2026] [::1]:61955 Accepted
+[Thu Feb 19 14:50:23 2026] [::1]:56265 [200]: GET / - Uncaught Error: Class 'App\App' not found in K:\backup agesa01\Chino\Documents\SITIO WEB\PRUEBAS\blackbox\erp-cr\public\index.php:27
+Stack trace:
+#0 {main}
+  thrown in K:\backup agesa01\Chino\Documents\SITIO WEB\PRUEBAS\blackbox\erp-cr\public\index.php on line 27
+[Thu Feb 19 14:50:23 2026] [::1]:56265 Closing
+[Thu Feb 19 14:50:23 2026] [::1]:61955 [404]: GET /favicon.ico - No such file or directory
+[Thu Feb 19 14:50:23 2026] [::1]:61955 Closing
+[Thu Feb 19 14:52:44 2026] [::1]:54550 Accepted
+[Thu Feb 19 14:52:44 2026] [::1]:51536 Accepted
+[Thu Feb 19 14:52:44 2026] [::1]:54550 [200]: GET / - Uncaught Error: Class 'App\App' not found in K:\backup agesa01\Chino\Documents\SITIO WEB\PRUEBAS\blackbox\erp-cr\public\index.php:27
+Stack trace:
+#0 {main}
+  thrown in K:\backup agesa01\Chino\Documents\SITIO WEB\PRUEBAS\blackbox\erp-cr\public\index.php on line 27
+[Thu Feb 19 14:52:44 2026] [::1]:54550 Closing
+[Thu Feb 19 14:54:39 2026] [::1]:51536 Closed without sending a request; it was probably just an unused speculative preconnection
+[Thu Feb 19 14:54:39 2026] [::1]:51536 Closing
